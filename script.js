@@ -168,3 +168,33 @@ function handleBackdropClick(event) {
 }
 
 renderApp(birdsData);
+function openWelcomeModal() {
+    const modal = document.getElementById("welcomeModal");
+    if (modal) {
+        modal.classList.remove("is-hidden");
+    }
+}
+
+function closeWelcomeModal() {
+    const modal = document.getElementById("welcomeModal");
+    if (modal) {
+        modal.classList.add("is-hidden");
+    }
+}
+
+function handleWelcomeBackdropClick(event) {
+    if (event.target.id === "welcomeModal") {
+        closeWelcomeModal();
+    }
+}
+
+document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+        closeWelcomeModal();
+        closeModal();
+    }
+});
+
+window.addEventListener("DOMContentLoaded", function () {
+    openWelcomeModal();
+});
