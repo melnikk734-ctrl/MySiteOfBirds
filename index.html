@@ -75,6 +75,20 @@
 
     <!-- Species Detail Modal -->
     <div id="birdModal" class="modal-backdrop is-hidden" onclick="handleBackdropClick(event)">
+        <!-- Welcome Modal -->
+    <div id="welcomeModal" class="modal-backdrop" onclick="handleWelcomeBackdropClick(event)">
+        <div class="modal-dialog welcome-dialog" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+            <button type="button" onclick="closeWelcomeModal()" class="modal-close" aria-label="Закрити вітання">✕</button>
+            <div class="welcome-body">
+                <div class="welcome-badge">🦅 Red Wings UA</div>
+                <h2 id="welcomeTitle" class="welcome-title">Вітаємо в каталозі рідкісних птахів України!</h2>
+                <p class="welcome-text">
+                    Тут ви можете переглядати види птахів із Червоної книги України, фільтрувати їх за регіонами та досліджувати ареали на інтерактивній мапі.
+                </p>
+                <button type="button" onclick="closeWelcomeModal()" class="welcome-btn">Почати перегляд</button>
+            </div>
+        </div>
+    </div>
         <div class="modal-dialog" role="dialog" aria-modal="true">
             <button type="button" onclick="closeModal()" class="modal-close" aria-label="Закрити вікно">✕</button>
             <div id="modalContent">
