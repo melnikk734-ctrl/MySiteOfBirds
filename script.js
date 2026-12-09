@@ -199,3 +199,8 @@ window.addEventListener("DOMContentLoaded", function () {
 });
 
 renderApp(birdsData);
+document.addEventListener("click", function (event) {
+    if (event.target.closest("#welcomeModal .modal-close") || event.target.closest(".welcome-btn")) {
+        closeWelcomeModal();
+    }
+});
