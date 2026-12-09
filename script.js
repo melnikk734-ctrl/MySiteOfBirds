@@ -167,7 +167,6 @@ function handleBackdropClick(event) {
     }
 }
 
-renderApp(birdsData);
 function openWelcomeModal() {
     const modal = document.getElementById("welcomeModal");
     if (modal) {
@@ -198,3 +197,5 @@ document.addEventListener("keydown", function (event) {
 window.addEventListener("DOMContentLoaded", function () {
     openWelcomeModal();
 });
+
+renderApp(birdsData);
