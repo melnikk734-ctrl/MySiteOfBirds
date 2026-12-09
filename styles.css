@@ -561,3 +561,56 @@ p {
     font-size: 14px;
     border-top: 1px solid #292524;
 }
+/* Welcome Modal */
+.welcome-dialog {
+    max-width: 480px;
+}
+
+.welcome-body {
+    padding: 32px 24px 28px;
+    text-align: center;
+}
+
+.welcome-badge {
+    display: inline-block;
+    background-color: #ecfdf5;
+    color: var(--forest);
+    border: 1px solid #a7f3d0;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    margin-bottom: 14px;
+}
+
+.welcome-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.welcome-text {
+    font-size: 15px;
+    color: #44403c;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.welcome-btn {
+    background-color: var(--forest);
+    color: var(--surface);
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.welcome-btn:hover {
+    background-color: var(--forest-dark);
+}
