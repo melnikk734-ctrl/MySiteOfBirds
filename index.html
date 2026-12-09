@@ -75,7 +75,15 @@
 
     <!-- Species Detail Modal -->
     <div id="birdModal" class="modal-backdrop is-hidden" onclick="handleBackdropClick(event)">
-        <!-- Welcome Modal -->
+        <div class="modal-dialog" role="dialog" aria-modal="true">
+            <button type="button" onclick="closeModal()" class="modal-close" aria-label="Закрити вікно">✕</button>
+            <div id="modalContent">
+                <!-- Populated via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Welcome Modal -->
     <div id="welcomeModal" class="modal-backdrop" onclick="handleWelcomeBackdropClick(event)">
         <div class="modal-dialog welcome-dialog" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
             <button type="button" onclick="closeWelcomeModal()" class="modal-close" aria-label="Закрити вітання">✕</button>
@@ -89,23 +97,8 @@
             </div>
         </div>
     </div>
-        <div class="modal-dialog" role="dialog" aria-modal="true">
-            <button type="button" onclick="closeModal()" class="modal-close" aria-label="Закрити вікно">✕</button>
-            <div id="modalContent">
-                <!-- Populated via JS -->
-            </div>
-        </div>
-    </div>
 
     <!-- Footer -->
     <footer class="site-footer">
         <p>© 2026 Red Wings UA. Дані відповідають Червоній книзі України та стандартам IUCN.</p>
     </footer>
-
-    <!-- Leaflet JS -->
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-
-    <!-- Application Logic -->
-    <script src="script.js"></script>
-</body>
-</html>
