@@ -1,0 +1,42 @@
+:root {
+  --forest: #1E3F20;
+  --earth: #8D5B4C;
+  --parchment: #F7F5F0;
+  --charcoal: #2B2D2F;
+  --amber-accent: #D97706;
+}
+
+body {
+  background-color: var(--parchment);
+  color: var(--charcoal);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+.site-header {
+  background-color: var(--forest);
+  color: #ffffff;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.hero-section {
+  background: linear-gradient(to right, var(--forest), #064e3b);
+  color: #ffffff;
+}
+
+.card-badge {
+  background-color: var(--earth);
+  color: #ffffff;
+}
+
+.detail-btn {
+  color: var(--amber-accent);
+  font-weight: 600;
+}
+
+.detail-btn:hover {
+  text-decoration: underline;
+}
